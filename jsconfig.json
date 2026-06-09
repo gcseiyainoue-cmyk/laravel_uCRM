@@ -5,7 +5,8 @@
         "paths": {
             "@/*": ["resources/js/*"],
             "ziggy-js": ["./vendor/tightenco/ziggy"]
-        }
+        },
+        "checkJs" : false
     },
     "exclude": ["node_modules", "public"]
 }
